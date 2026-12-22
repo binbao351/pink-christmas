@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A present for you</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Tap the bow to open it.">
+<meta property="og:title" content="A present for you">
+<meta property="og:description" content="Tap the bow to open it.">
+<meta name="theme-color" content="#4a1338">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23e0245e' d='M32 57C8 40 4 28 4 20 4 11 11 6 18 6c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 8-4 20-28 37z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Mali:wght@400;600&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<noscript><style>#wrap{display:none}</style></noscript>
+</head>
+<body class="wrapped">
+
+<!-- Shared drawings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gRed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5f8d"/><stop offset="1" stop-color="#c4164c"/></linearGradient>
+    <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd3df"/><stop offset="1" stop-color="#ff8fb3"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b8"/><stop offset="1" stop-color="#f6b64b"/></linearGradient>
+    <symbol id="o-heart" viewBox="0 0 64 64"><path fill="url(#gRed)" d="M32 58C10 42 5 31 5 22 5 13 12 8 18 8c6 0 11 3 14 9 3-6 8-9 14-9 6 0 13 5 13 14 0 9-5 20-27 36z"/><path d="M13 23c0-5 3-8 7-8" stroke="#ffc6d6" stroke-width="4" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="o-bauble" viewBox="0 0 64 64"><rect x="26" y="4" width="12" height="9" rx="2" fill="#f6b64b"/><circle cx="32" cy="36" r="24" fill="url(#gPink)"/><path d="M9 32q6 6 11.500 0t11.500 0 11.500 0 11.500 0v9q-6 6-11.500 0t-11.500 0-11.500 0-11.500 0z" fill="#fff"/><path d="M17 25c2-5 6-8 10-8" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/></symbol>
+    <symbol id="o-cane" viewBox="0 0 64 64"><path d="M24 57V24a12 12 0 0 1 24 0v5" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M24 57V24a12 12 0 0 1 24 0v5" fill="none" stroke="#e0245e" stroke-width="12" stroke-dasharray="7 8"/></symbol>
+    <symbol id="o-bow" viewBox="0 0 64 64"><path d="M28 34 14 58l9-2 4 6 8-26zM36 34l14 24-9-2-4 6-8-26z" fill="#c4164c"/><path d="M32 28C22 10 6 10 5 18c-1 10-1 20 3 24 6 4 18-2 24-14zM32 28c10-18 26-18 27-10 1 10 1 20-3 24-6 4-18-2-24-14z" fill="url(#gRed)"/><rect x="25" y="20" width="14" height="17" rx="5" fill="#ff8fb3"/></symbol>
+    <symbol id="o-star" viewBox="0 0 64 64"><path d="m32 4 8.500 18.500L60 25 45.500 38.500 49.500 59 32 48.500 14.500 59l4-20.500L4 25l19.500-2.500z" fill="url(#gGold)" stroke="#f6b64b" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="o-ginger" viewBox="0 0 64 64"><g fill="#c97a4a"><circle cx="32" cy="17" r="13"/><path d="M12 28h40a6 6 0 0 1 0 12H42l8 14a6 6 0 0 1-11 5l-7-11-7 11a6 6 0 0 1-11-5l8-14H12a6 6 0 0 1 0-12z"/></g><g fill="#4a1230"><circle cx="27" cy="16" r="2"/><circle cx="37" cy="16" r="2"/></g><path d="M27 21q5 4 10 0" stroke="#fff" stroke-width="2.500" fill="none" stroke-linecap="round"/><path d="M12 31v6M52 31v6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M32 41c-5-3-6-6-6-8 0-4 5-4 6-1 1-3 6-3 6 1 0 2-1 5-6 8z" fill="#ff5f8d"/></symbol>
+    <symbol id="o-bell" viewBox="0 0 64 64"><circle cx="32" cy="54" r="6" fill="#c4164c"/><path d="M32 6c14 0 18 11 18 22 0 12 3 16 8 21H6c5-5 8-9 8-21C14 17 18 6 32 6z" fill="url(#gGold)"/><path d="M22 19c1-4 4-7 7-7" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M12 40h40" stroke="#e0245e" stroke-width="5"/></symbol>
+    <symbol id="o-mitten" viewBox="0 0 64 64"><path d="M16 44V22a14 14 0 0 1 28 0v8c3-6 14-6 14 1 0 6-8 13-14 15z" fill="url(#gPink)"/><rect x="12" y="43" width="35" height="15" rx="7" fill="#fff"/><path d="M30 37c-6-4-8-7-8-10 0-5 6-5 8-1 2-4 8-4 8 1 0 3-2 6-8 10z" fill="#e0245e"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 64 64"><path d="M32 57C8 40 4 28 4 20 4 11 11 6 18 6c6 0 11 3 14 9 3-6 8-9 14-9 7 0 14 5 14 14 0 8-4 20-28 37z"/></symbol>
+    <symbol id="pine" viewBox="0 0 100 150"><path d="M45 128h10v22H45z" fill="#4a1338"/><path d="M50 0 76 48H64l24 40H74l22 42H4l22-42H12l24-40H24z"/><path d="M50 0 24 48h12l5-7 6 8 5-9z M36 48 12 88h14l8-9 7 10 9-11z M26 88 4 130l14-6 10 6 10-8 12 9z" fill="#ffe3ea" opacity=".85"/></symbol>
+  </defs>
+</svg>
+
+<!-- The whole screen is a wrapped present -->
+<button id="wrap" type="button" aria-label="Tap the bow to open your present">
+  <span class="paper left"></span><span class="paper right"></span>
+  <span class="ribbon-h"></span>
+  <span class="bow"><svg viewBox="0 0 320 260" aria-hidden="true">
+    <path d="M140 128 74 252l36-10 18 18 36-120zM180 128l66 124-36-10-18 18-36-120z" fill="#a50f3f"/>
+    <path d="M160 112C120 20 30 6 16 40c-10 34-10 94 8 116 30 22 104 0 136-44z" fill="#e0245e"/>
+    <path d="M160 112c40-92 130-106 144-72 10 34 10 94-8 116-30 22-104 0-136-44z" fill="#e0245e"/>
+    <path d="M150 108C112 62 60 48 42 62c-4 24-4 56 4 74 28 4 78-6 104-28zM170 108c38-46 90-60 108-46 4 24 4 56-4 74-28 4-78-6-104-28z" fill="#a50f3f"/>
+    <path d="M28 40c22-20 66-6 96 24M292 40c-22-20-66-6-96 24" fill="none" stroke="#ff86a8" stroke-width="7" stroke-linecap="round"/>
+    <rect x="128" y="78" width="64" height="68" rx="20" fill="#f2447a"/><path d="M142 92q-4 20 0 40" stroke="#ffa3bd" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </svg></span>
+  <span class="tag"><span>To <b class="her">my love</b></span><span>From <b class="from">me</b></span><i>Tap the bow to open</i></span>
+</button>
+
+<div id="page">
+<div id="status">
+  <a href="#letter" id="hearts" aria-label="Hearts found: 0 of 3"><svg><use href="#i-heart"/></svg><svg><use href="#i-heart"/></svg><svg><use href="#i-heart"/></svg></a>
+  <button id="sound" type="button" aria-pressed="false" aria-label="Music">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round"/><circle cx="6.500" cy="18" r="3" fill="currentColor"/><circle cx="17.500" cy="16" r="3" fill="currentColor"/><path class="off" d="M3 3l18 18" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<header id="top">
+  <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a1338"/><stop offset=".38" stop-color="#97305f"/><stop offset=".66" stop-color="#ee7399"/><stop offset=".85" stop-color="#ffc0c9"/></linearGradient>
+      <linearGradient id="moon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6ea"/><stop offset="1" stop-color="#ffcfd2"/></linearGradient>
+      <linearGradient id="snow1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe6ec"/><stop offset="1" stop-color="#fff3f5"/></linearGradient>
+      <linearGradient id="ball" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#fff1f4"/><stop offset="1" stop-color="#f5b3c7"/></linearGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <g id="stars" fill="#ffe9ee"></g>
+    <circle cx="720" cy="620" r="268" fill="#ffd9dd" opacity=".28"/>
+    <circle cx="720" cy="620" r="222" fill="url(#moon)"/>
+    <g fill="#ffc3cb" opacity=".6"><circle cx="630" cy="530" r="26"/><circle cx="826" cy="500" r="17"/><circle cx="850" cy="585" r="34"/><circle cx="690" cy="460" r="13"/></g>
+    <path d="M0 640C110 560 210 560 320 630 420 560 500 590 590 670 700 700 790 700 880 660 970 570 1060 560 1170 630 1270 570 1370 580 1440 620V900H0z" fill="#d8618d"/>
+    <path d="M0 700C160 630 300 660 440 720 620 780 830 780 1000 715 1150 655 1300 650 1440 700V900H0z" fill="#f08aab"/>
+    <g fill="#a23768"><use href="#pine" x="70" y="575" width="80" height="120"/><use href="#pine" x="150" y="600" width="64" height="96"/><use href="#pine" x="345" y="610" width="72" height="108"/><use href="#pine" x="1240" y="565" width="72" height="108"/><use href="#pine" x="1320" y="580" width="84" height="126"/><use href="#pine" x="925" y="625" width="66" height="99"/></g>
+    <path d="M0 760C200 690 380 740 560 780 760 815 960 780 1120 745 1260 715 1380 730 1440 750V900H0z" fill="#ffc4d2"/>
+    <!-- Cottage -->
+    <g id="cottage">
+      <path d="M1226 548h34v70h-34z" fill="#8d2857"/><path d="M1220 540h46v16h-46z" fill="#fff"/>
+      <path d="M1040 650h230v118h-230z" fill="#c4457a"/><path d="M1040 650h60v118h-60z" fill="#a23768"/>
+      <path d="M1010 662 1155 545l145 117z" fill="#7d2350"/><path d="M1000 668c-6-14 6-22 16-28l139-112 139 112c12 8 22 16 16 28-10 12-24-4-34 0-14 12-26 8-38-2-14 12-32 10-44 0-12 12-28 10-40-2-14 12-30 12-42 0-14 12-30 10-42 0-16 12-52 18-70 4z" fill="#fff"/>
+      <path d="M1130 768v-60a25 25 0 0 1 50 0v60z" fill="#5a1a40"/><circle cx="1170" cy="736" r="4" fill="#ffd77a"/><circle cx="1155" cy="706" r="11" fill="none" stroke="#ff8fb3" stroke-width="6"/>
+      <g class="win" fill="#ffd77a"><rect x="1058" y="692" width="46" height="42" rx="5"/><rect x="1206" y="692" width="46" height="42" rx="5"/></g>
+      <path d="M1081 692v42M1058 713h46M1229 692v42M1206 713h46" stroke="#7d2350" stroke-width="4"/>
+      <g fill="#fff"><rect x="1052" y="732" width="58" height="9" rx="4.500"/><rect x="1200" y="732" width="58" height="9" rx="4.500"/></g>
+    </g>
+    <g fill="#7d2350"><use href="#pine" x="180" y="585" width="130" height="195"/><use href="#pine" x="20" y="625" width="112" height="168"/><use href="#pine" x="410" y="655" width="86" height="129"/><use href="#pine" x="1330" y="630" width="110" height="165"/><use href="#pine" x="950" y="660" width="78" height="117"/></g>
+    <path d="M0 800C240 750 420 800 620 806 860 812 1080 770 1440 806V900H0z" fill="url(#snow1)"/>
+    <!-- Snow couple -->
+    <ellipse cx="712" cy="822" rx="170" ry="13" fill="#f3b2c5"/>
+    <g id="couple">
+      <g class="p1">
+        <ellipse cx="642" cy="768" rx="66" ry="58" fill="url(#ball)"/><circle cx="646" cy="676" r="47" fill="url(#ball)"/>
+        <path d="M600 706q46 26 92 0l3 20q-50 27-98 0z" fill="#e0245e"/><path d="M612 718l-10 54 24 3 7-50z" fill="#c4164c"/>
+        <path d="M602 652q-2-56 48-60 42 0 42 54z" fill="#97305f"/><path d="M596 656q50-24 100-6l1-15q-52-18-104 5z" fill="#fff"/><circle cx="650" cy="588" r="13" fill="#fff"/>
+        <g fill="#4a1230"><circle cx="642" cy="674" r="5"/><circle cx="672" cy="674" r="5"/></g><path d="M646 696q8 8 16 0" stroke="#4a1230" stroke-width="4" fill="none" stroke-linecap="round"/><path d="m658 677 27 5-27 5z" fill="#ff8a5c"/><g fill="#ff9ab8"><ellipse cx="628" cy="686" rx="8" ry="5"/><ellipse cx="684" cy="693" rx="6" ry="4"/></g>
+        <g fill="#97305f"><circle cx="652" cy="750" r="5"/><circle cx="653" cy="774" r="5"/></g>
+      </g>
+      <g class="p2">
+        <ellipse cx="780" cy="774" rx="60" ry="52" fill="url(#ball)"/><circle cx="776" cy="690" r="43" fill="url(#ball)"/>
+        <path d="M736 716q42 24 82 0l3 18q-44 24-88 0z" fill="#ff8fb3"/><path d="M800 726l12 46-22 5-9-44z" fill="#f26c98"/>
+        <path d="M744 688q7-10 14 0M775 688q7-10 14 0" stroke="#4a1230" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M757 707q8 8 16 0" stroke="#4a1230" stroke-width="4" fill="none" stroke-linecap="round"/><path d="m766 692-25 4 25 5z" fill="#ff8a5c"/><g fill="#ff9ab8"><ellipse cx="795" cy="700" rx="8" ry="5"/><ellipse cx="742" cy="706" rx="6" ry="4"/></g>
+        <use href="#o-bow" x="774" y="624" width="58" height="58"/>
+      </g>
+      <path d="M690 758q24 20 44 6" stroke="#7a3a4a" stroke-width="7" fill="none" stroke-linecap="round"/><use href="#o-heart" x="694" y="748" width="34" height="34"/>
+    </g>
+  </svg>
+  <canvas class="snow" aria-hidden="true"></canvas>
+  <div class="hello">
+    <h1>Merry Christmas, <span class="her">my love</span></h1>
+    <p id="count" role="timer">Christmas is almost here</p>
+    <a class="btn" href="#tree">Start with the tree</a>
+  </div>
+  <button id="kiss" type="button" aria-label="Tap the snow couple"></button>
+</header>
+
+<main>
+<section id="tree" class="band">
+  <div class="split">
+    <div class="stage" id="stage">
+      <svg viewBox="0 0 600 740" aria-hidden="true">
+        <defs><linearGradient id="t1" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e0558a"/><stop offset=".55" stop-color="#ff9dbd"/><stop offset="1" stop-color="#ffc0d2"/></linearGradient>
+        <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a1338"/><stop offset="1" stop-color="#97305f"/></linearGradient><clipPath id="c2"><path d="M300 250c32 82 98 164 172 214q-26 20-54 4-28 24-60 4-28 24-58 4-30 20-58-4-32 20-60-4-28 16-54-4C202 414 268 332 300 250z"/></clipPath><clipPath id="c3"><path d="M300 370C340 460 420 550 510 610q-30 22-62 4-32 28-72 6-38 28-76 6-38 22-76-6-40 22-72-6-32 18-62-4C180 550 260 460 300 370z"/></clipPath></defs>
+        <path d="M0 740V300a300 300 0 0 1 600 0v440z" fill="url(#room)"/>
+        <g fill="#ffd9e3" opacity=".7"><circle cx="110" cy="210" r="3"/><circle cx="180" cy="110" r="4"/><circle cx="450" cy="130" r="3"/><circle cx="520" cy="250" r="4"/><circle cx="70" cy="370" r="3"/><circle cx="420" cy="60" r="3"/><circle cx="545" cy="400" r="3"/></g>
+        <path d="M0 668q300-50 600 0v72H0z" fill="#ffe3ea"/>
+        <ellipse cx="290" cy="694" rx="200" ry="17" fill="#f3b2c5"/>
+        <path d="M272 610h56v84h-56z" fill="#7a3a4a"/><path d="M272 610h22v84h-22z" fill="#5a2438"/>
+        <path d="M300 370C340 460 420 550 510 610q-30 22-62 4-32 28-72 6-38 28-76 6-38 22-76-6-40 22-72-6-32 18-62-4C180 550 260 460 300 370z" fill="url(#t1)"/>
+        <g clip-path="url(#c3)"><path transform="translate(-12 26)" d="M472 464q-26 20-54 4-28 24-60 4-28 24-58 4-30 20-58-4-32 20-60-4-28 16-54-4z" fill="#a92f63" opacity=".5"/></g>
+        <path d="M300 250c32 82 98 164 172 214q-26 20-54 4-28 24-60 4-28 24-58 4-30 20-58-4-32 20-60-4-28 16-54-4C202 414 268 332 300 250z" fill="url(#t1)"/>
+        <g clip-path="url(#c2)"><path transform="translate(-10 24)" d="M432 316q-22 18-46 4-22 20-46 2-20 20-40 2-20 18-40-2-24 18-46-2-24 14-46-4z" fill="#a92f63" opacity=".5"/></g>
+        <path d="M300 92c24 88 78 172 132 224q-22 18-46 4-22 20-46 2-20 20-40 2-20 18-40-2-24 18-46-2-24 14-46-4C222 264 276 180 300 92z" fill="url(#t1)"/>
+        <g fill="#fff" opacity=".92"><path d="M432 316q-22 18-46 4-22 20-46 2-20 20-40 2-20 18-40-2-24 18-46-2-24 14-46-4l14-15q18 8 36-4 20 14 42 0 20 16 40 1 20 15 42-2 20 14 40 1 18 12 36 3z"/><path d="M472 464q-26 20-54 4-28 24-60 4-28 24-58 4-30 20-58-4-32 20-60-4-28 16-54-4l18-14q20 8 40-4 26 16 54 0 28 18 58 0 28 18 58 0 28 16 52 0 22 12 46 4z"/><path d="M510 610q-30 22-62 4-32 28-72 6-38 28-76 6-38 22-76-6-40 22-72-6-32 18-62-4l20-15q24 10 46-4 34 18 68 0 38 22 76 0 38 20 76-2 34 18 66 2 34 12 52 4z"/></g>
+        <g id="bulbs"></g>
+        <use id="topper" href="#o-star" x="258" y="38" width="84" height="84"/>
+      </svg>
+      <div id="hung"></div>
+    </div>
+    <div class="side">
+      <h2>Dress the tree</h2>
+      <p>Drag a decoration onto a branch, or just tap one and it finds its own spot. Hang six to light the star.</p>
+      <div id="tray"></div>
+      <div class="row"><button class="btn" id="lights" type="button" aria-pressed="false">Turn the lights on</button><button class="link" id="clear" type="button">Start over</button></div>
+      <p class="say" id="treeSay" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section id="game" class="band">
+  <div class="head"><h2>Catch the hearts</h2>
+  <p>Move the cat with your finger, mouse or arrow keys. Hearts are worth 1, presents 3, and snowballs take 2 away. Reach 20 in thirty seconds.</p></div>
+  <div class="cab">
+    <canvas id="play" tabindex="0" aria-label="Catch the hearts game. Use the left and right arrow keys."></canvas>
+    <div class="score"><span><b id="pts">0</b> of 20</span><span id="best"></span><span><b id="secs">30</b> sec</span></div>
+    <div class="over" id="over"><p id="overSay" role="status">The cat is ready when you are.</p><button class="btn" id="go" type="button">Play</button></div>
+  </div>
+</section>
+
+<section id="presents" class="band">
+  <div class="head"><h2>Six little presents</h2>
+  <p>Each one is a promise. Take a screenshot when you want to cash one in.</p></div>
+  <div id="gifts"></div>
+</section>
+
+<section id="letter" class="band">
+  <canvas class="snow" aria-hidden="true"></canvas>
+  <div class="inner">
+    <h2 id="letterHead">One last thing</h2>
+    <p id="need" role="status">This one is sealed with three hearts.</p>
+    <div id="envBox">
+      <button id="env" type="button" aria-label="Open the letter"><svg viewBox="0 0 480 320" aria-hidden="true">
+        <rect x="4" y="4" width="472" height="312" rx="16" fill="#ff8fb3"/><path d="M12 312 200 160M468 312 280 160" stroke="#ee6b97" stroke-width="5"/><path d="M8 310 240 130l232 180q-4 6-12 6H20q-8 0-12-6z" fill="#ffa9c4"/>
+        <path class="flap" d="M8 12Q12 4 22 4h436q10 0 14 8L260 186q-20 15-40 0z" fill="#ffc4d6" stroke="#ee6b97" stroke-width="3"/>
+        <g class="seal"><path d="M240 128c18-6 30 4 38 14 14 6 18 20 14 34 2 16-8 28-22 32-10 12-26 12-38 6-16 0-28-10-30-24-10-12-8-28 2-38 4-16 20-24 36-24z" fill="#a50f3f"/><circle cx="243" cy="171" r="33" fill="#d01c55"/>
+        <g id="sealHearts"><use href="#i-heart" x="214" y="163" width="17" height="17"/><use href="#i-heart" x="234.500" y="163" width="17" height="17"/><use href="#i-heart" x="255" y="163" width="17" height="17"/></g></g>
+      </svg></button>
+      <button class="link" id="peek" type="button">I can't wait, open it now</button>
+    </div>
+    <article id="paper" hidden tabindex="-1">
+      <p class="dear">Dear <span class="her">my love</span>,</p>
+      <div id="words"></div>
+      <p class="sign">Always yours,<br><span class="from">me</span></p>
+    </article>
+    <button class="btn" id="wish" type="button" hidden>Make a wish</button>
+  </div>
+</section>
+</main>
+</div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
